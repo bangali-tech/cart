@@ -3,11 +3,23 @@
    (হেডার/ফুটারের স্টাইল হোম পেজের style.css থেকে আসে)
    ================================= */
 
+/* ফুটার সবসময় পেজের নিচে থাকবে */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
 .cart-section {
+    width: 100%;
     max-width: 1000px;
     margin: 0 auto;
     padding: 45px 5% 60px;
-    min-height: 60vh;
+    flex: 1;
+}
+
+.main-footer {
+    margin-top: auto;
 }
 
 .cart-section h2 {
